@@ -1,0 +1,59 @@
+[
+  {
+    "id": "dash_hr_main",
+    "title": {
+      "uz": "Xodimlar Statistikasi",
+      "ru": "Статистика Сотрудников",
+      "en": "Employee Statistics"
+    },
+    "description": {
+      "uz": "Xodimlar va bo'limlar bo'yicha umumiy hisobot",
+      "ru": "Общий отчет по сотрудникам и отделам",
+      "en": "General report on employees and departments"
+    },
+    "icon": "Users",
+    "createdAt": "2026-01-24T10:00:00Z",
+    "updatedAt": "2026-01-24T10:00:00Z",
+    "widgets": [
+      {
+        "id": "w_kpi_1",
+        "type": "kpi-card",
+        "title": "Total Employees",
+        "layout": { "i": "w_kpi_1", "x": 0, "y": 0, "w": 3, "h": 2 },
+        "config": {
+          "title": { "uz": "Jami Xodimlar", "ru": "Всего Сотрудников", "en": "Total Employees" },
+          "items": []
+        }
+      },
+      {
+        "id": "w_chart_1",
+        "type": "bar-simple",
+        "title": "Salary by Dept",
+        "layout": { "i": "w_chart_1", "x": 3, "y": 0, "w": 6, "h": 4 },
+        "config": {
+          "title": { "uz": "Bo'limlar kesimida maosh", "ru": "Зарплата по отделам", "en": "Salary by Department" },
+          "items": [
+             { "id": "s1", "name": { "uz": "Maosh", "ru": "Зарплата", "en": "Salary" }, "color": "#4f46e5" }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "dash_finance",
+    "title": {
+      "uz": "Moliya Ko'rsatkichlari",
+      "ru": "Финансовые Показатели",
+      "en": "Financial Metrics"
+    },
+    "description": {
+      "uz": "Kirim va chiqimlar tahlili",
+      "ru": "Анализ доходов и расходов",
+      "en": "Analysis of income and expenses"
+    },
+    "icon": "Banknote",
+    "createdAt": "2026-01-20T10:00:00Z",
+    "updatedAt": "2026-01-20T10:00:00Z",
+    "widgets": []
+  }
+]

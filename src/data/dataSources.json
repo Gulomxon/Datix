@@ -1,0 +1,116 @@
+{
+  "data_sources": [
+    {
+      "id": 1,
+      "code": "CDW_01",
+      "name": "Corporate Data Warehouse",
+      "db_type": "Oracle",
+      "connection_type": "TNS",
+      "is_active": true,
+      "connection": {
+        "host": "oracle-prod.company.com",
+        "port": 1521,
+        "service_name": "CORPDB",
+        "sid": "",
+        "tns_name": "CORPDB_PROD",
+        "username": "corp_reader",
+        "password_encrypted": "********"
+      },
+      "options": [
+        { "key": "fetchSize", "value": "1000" },
+        { "key": "timeout", "value": "30" }
+      ],
+      "created_at": "2024-01-15T10:00:00Z",
+      "updated_at": "2025-01-10T14:30:00Z",
+      "updated_by": 1
+    },
+    {
+      "id": 2,
+      "code": "FIN_LEG",
+      "name": "Finance Legacy (TNS)",
+      "db_type": "Oracle",
+      "connection_type": "TNS",
+      "is_active": true,
+      "connection": {
+        "host": "",
+        "port": 1521,
+        "service_name": "",
+        "sid": "",
+        "tns_name": "FINDB_PROD_ALIAS",
+        "username": "fin_reporter",
+        "password_encrypted": "********"
+      },
+      "options": [],
+      "created_at": "2024-02-20T09:00:00Z",
+      "updated_at": "2025-01-08T11:00:00Z",
+      "updated_by": 1
+    },
+    {
+      "id": 3,
+      "code": "HR_PG",
+      "name": "HR System (Postgres)",
+      "db_type": "PostgreSQL",
+      "connection_type": "Basic",
+      "is_active": true,
+      "connection": {
+        "host": "postgres-hr.company.com",
+        "port": 5432,
+        "service_name": "hr_database",
+        "sid": "",
+        "tns_name": "",
+        "username": "hr_reader",
+        "password_encrypted": "********"
+      },
+      "options": [
+        { "key": "ssl", "value": "true" }
+      ],
+      "created_at": "2024-03-10T08:00:00Z",
+      "updated_at": "2025-01-05T16:00:00Z",
+      "updated_by": 1
+    },
+    {
+      "id": 4,
+      "code": "AUDIT_MS",
+      "name": "Audit Logs (MSSQL)",
+      "db_type": "MSSQL",
+      "connection_type": "Basic",
+      "is_active": false,
+      "connection": {
+        "host": "mssql-audit.company.com",
+        "port": 1433,
+        "service_name": "AuditDB",
+        "sid": "",
+        "tns_name": "",
+        "username": "audit_user",
+        "password_encrypted": "********"
+      },
+      "options": [],
+      "created_at": "2024-04-05T12:00:00Z",
+      "updated_at": "2025-01-02T09:00:00Z",
+      "updated_by": 1
+    },
+    {
+      "id": 5,
+      "code": "WEB_MY",
+      "name": "Web Portal (MySQL)",
+      "db_type": "MySQL",
+      "connection_type": "Basic",
+      "is_active": true,
+      "connection": {
+        "host": "mysql-web.company.com",
+        "port": 3306,
+        "service_name": "web_portal",
+        "sid": "",
+        "tns_name": "",
+        "username": "web_reader",
+        "password_encrypted": "********"
+      },
+      "options": [
+        { "key": "charset", "value": "utf8mb4" }
+      ],
+      "created_at": "2024-05-18T14:00:00Z",
+      "updated_at": "2025-01-12T10:00:00Z",
+      "updated_by": 1
+    }
+  ]
+}
